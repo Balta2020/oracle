@@ -1,0 +1,161 @@
+#EXTM3U
+#EXTINF:-1, SKY LA LIGA 
+http://190.92.10.66:4000/play/a001/index.m3u8
+#EXTINF:-1, EVENTOS 
+http://38.188.186.47:4000/play/a03r
+#EXTINF:-1, ESPN DEPORTES 
+https://ccf.marsrivagg.click/espndeportes/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, ESPN 
+http://190.108.89.228:8000/play/a0bz/index.m3u8
+#EXTINF:-1, ESPN 
+https://ccf.marsrivagg.click/espn/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, ESPN CHILE 
+https://ccf.marsrivagg.click/espncl/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, ESPN  2
+http://181.13.252.102:8000/play/a059/index.m3u8
+#EXTINF:-1, ESPN 2
+https://ccf.marsrivagg.click/espn2/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, ESPN 2 CHILE 
+https://ccf.marsrivagg.click/espn2cl/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, ESPN 3
+http://190.108.89.228:8000/play/a0bw/index.m3u8
+#EXTINF:-1, ESPN 3
+https://ccf.marsrivagg.click/espn3/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, ESPN 4
+http://181.13.252.102:8000/play/a076/index.m3u8
+#EXTINF:-1, ESPN 4
+https://ccf.marsrivagg.click/espn4/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, ESPN 5
+http://190.60.48.85:9080/play/a1dv/index.m3u8
+#EXTINF:-1, ESPN 5
+https://ccf.marsrivagg.click/espn5/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, ESPN 6
+http://190.108.89.228:8000/play/a0bx/index.m3u8
+#EXTINF:-1, ESPN 6
+https://ccf.marsrivagg.click/espn6/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, ESPN 7
+http://190.108.89.228:8000/play/a09g/index.m3u8
+#EXTINF:-1, ESPN 7
+https://ccf.marsrivagg.click/espn7/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, ESPN PREMIUN 
+http://190.108.89.228:8000/play/a0cy/index.m3u8
+#EXTINF:-1, DISNEY 1
+https://beeasz.marsrivagg.click/disney1/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, DISNEY 2
+https://beeasz.marsrivagg.click/disney2/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, DISNEY 3
+https://beeasz.marsrivagg.click/disney3/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, DISNEY 4
+https://beeasz.marsrivagg.click/disney4/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, DISNEY 5
+https://beeasz.marsrivagg.click/disney5/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, DISNEY 6
+https://beeasz.marsrivagg.click/disney6/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, DISNEY 7
+https://beeasz.marsrivagg.click/disney7/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, DISNEY 8
+https://beeasz.marsrivagg.click/disney8/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, DISNEY 9
+https://beeasz.marsrivagg.click/disney9/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, DISNEY 10
+https://beeasz.marsrivagg.click/disney10/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, DIRECTV 
+http://190.108.89.228:8000/play/a05w/index.m3u8
+#EXTINF:-1, DIRECTV 
+https://ccf.marsrivagg.click/dsports/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, DIRECTV 2
+https://beeasz.marsrivagg.click/dsports2/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, TNT SPORT ARG 
+http://181.13.252.102:8000/play/a0bc/index.m3u8
+#EXTINF:-1, TNT SPORT MX
+https://beeasz.marsrivagg.click/tntmx/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, TNT SPORT MX OP2
+https://quuywe.marsrivagg.click/spacemx/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, FOX SPORTS AR
+http://181.13.252.102:8000/play/a07j/index.m3u8
+#EXTINF:-1, FOX SPORTS AR
+https://quuywe.marsrivagg.click/fox1ar/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, FOX SPORTS 2 AR
+http://181.13.252.102:8000/play/a05c/index.m3u8
+#EXTINF:-1, FOX SPORTS 2 AR
+https://quuywe.marsrivagg.click/fox2ar/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, FOX SPORTS 3 AR
+http://181.13.252.102:8000/play/a02t/index.m3u8
+#EXTINF:-1, FOX SPORTS 3 AR
+https://quuywe.marsrivagg.click/fox3ar/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, FOX SPORTS MX
+https://quuywe.marsrivagg.click/fox1mx/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, FOX SPORTS 2 MX
+https://quuywe.marsrivagg.click/fox2mx/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, FOX SPORTS 3 MX
+https://quuywe.marsrivagg.click/fox3mx/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, FOX DEPORTES 
+https://ccf.marsrivagg.click/foxdeportes/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, FOX PREMIUN 
+https://ccf.marsrivagg.click/foxpremium/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, VIX TUDN
+http://148.113.207.98:8000/play/a002/index.m3u8
+#EXTINF:-1, TUDN USA
+https://ccf.marsrivagg.click/tudnus/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, TUDN MX
+https://ccf.marsrivagg.click/tudnmx/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, UNIVERSO
+https://ccf.marsrivagg.click/universo/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, TELEMUNDO 
+https://ccf.marsrivagg.click/telemundo/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, AZTECA 7
+http://103.111.40.242:9999/play/a03w/index.m3u8
+#EXTINF:-1, AZTECA 7
+https://ccf.marsrivagg.click/azteca7/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, CANAL 5 MX
+https://ccf.marsrivagg.click/canal5mx/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, FUTV
+http://190.92.10.66:4000/play/a00c/index.m3u8 
+#EXTINF:-1, MOVISTAR DEPORTES 
+http://190.108.89.228:8000/play/a0cl/index.m3u8
+#EXTINF:-1,CLARO SPORTS 
+http://186.148.163.18:8000/play/a03g/index.m3u8
+#EXTINF:-1, CLARO SPORTS MX 
+https://dai.google.com/linear/hls/event/yINISWAPQ0CPhPixe-40wQ/master.m3u8
+#EXTINF:-1, GOL TV
+https://ccf.marsrivagg.click/goltv/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, GOL PERU 
+https://ccf.marsrivagg.click/golperu/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, TSN 1
+https://ccf.marsrivagg.click/tsn1/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,TSN 2
+https://ccf.marsrivagg.click/tsn2/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,TSN 3
+https://ccf.marsrivagg.click/tsn3/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,TSN 4
+https://ccf.marsrivagg.click/tsn4/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,TSN 5
+https://ccf.marsrivagg.click/tsn5/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, FIFA +
+https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
+#EXTINF:-1, TELEAMAZONAS
+https://ccf.marsrivagg.click/ecdf/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, SPORTV BR
+https://ccf.marsrivagg.click/sportv1/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, CBS SPORTS 
+https://ccf.marsrivagg.click/cbs/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, EVENTO 
+https://pjxvijl.5606087801.art:8443/hls/yp6y5.m3u8?s=82X9uKLzYogsq2h9TjUgOw&e=1765585825
+#EXTINF:-1, EVENTO 
+https://ccndx.marsrivagg.click/espndeportes/tracks-v1a1/mono.m3u8?ip=201.220.137.238&token=da9642d0b122aaf3ca6b86b3fc66d7609b9ff13c-f3-1765609410-1765555410
+#EXTINF:-1, EVENTO 
+https://pjxvijl.5606087801.art:8443/hls/pdiez3cpk4198.m3u8?s=9t-hxoLIARGfVeOMXpoSLA&e=1765585497
+#EXTINF:-1, EVENTO 
+https://pjxvijl.5606087801.art:8443/hls/m4vi31opfdn06q4.m3u8?s=3snrV-tomoYDqZ4hv-Nrfg&e=1765585635
+#EXTINF:-1, EVENTO 
+https://pjxvijl.5606087801.art:8443/hls/s426q9grik.m3u8?s=nUdm3TuBx__Hffl-XMfwrg&e=1765585699
+#EXTINF:-1, EVENTO 
+https://pjxvijl.5606087801.art:8443/hls/h3nks9hpg.m3u8?s=wMy-TytC8htnZXk6E1G51g&e=1765585742
+#EXTINF:-1, EVENTO 
+https://zap-live1-ott.izzigo.tv/2/out/u/dash/SKYSPORTS16HD/manifest.ts.m3u8
+#EXTINF:-1, EVENTO 
+https://ccndx.marsrivagg.click/espn/tracks-v1a1/mono.m3u8?ip=201.220.137.238&token=cb07a1ad0f6283620c2c7f46c364255439656c69-a1-1765609565-1765555565
+#EXTINF:-1, EVENTO 
+https://qzv4jmsc.fubohd.com/espn2/mono.m3u8?token=abafc0e31ab795027d352685bc2b47a643d23aab-c1-1765581629-1765563629
+#EXTINF:-1, EVENTO 
+https://rm8zcvk3.fubohd.com/espn3/mono.m3u8?token=f68c60a27a62a8f6d3a0f975e5a084aae7e106c8-1c-1765581767-1765563767
